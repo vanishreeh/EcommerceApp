@@ -18,6 +18,7 @@ namespace ProductAPP
                 Console.WriteLine(product.ProductName);
                 Console.WriteLine(product.CategoryId);
                 Console.WriteLine(product.Price);
+                Console.WriteLine("****************");
             }
             catch (ProductNotFoundException pnex)
             {
